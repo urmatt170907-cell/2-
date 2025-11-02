@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Counter</title>
+</head>
+<body>
+<!--<div>-->
+<!--    <button>red</button>-->
+<!--    <button>blue</button>-->
+<!--    <button>yellow</button>-->
+<!--    <button>green</button>-->
+<!--    <button>purple</button>-->
+<!--</div>-->
+<!--               1-->
+<!--<h1 id="value">0</h1>-->
+
+<!--<button id="increment">+1</button>-->
+<!--<button id="decrement">-1</button>-->
+<!--                            2-->
+<!--<div class="wrap">-->
+<!--    <div id="box" aria-label="tracking box">-->
+<!--        <div class="coords" id="coordsOverlay">x: — , y: —</div>-->
+<!--        <div id="cursorDot" aria-hidden="true"></div>-->
+<!--    </div>-->
+<!--    -->
+<!--    <div id="info">-->
+<!--        <strong>Координаты:</strong>-->
+<!--        <div>Относительно блока: <span id="rel">—</span></div>-->
+<!--        <div>Относительно страницы (client): <span id="client">—</span></div>-->
+<!--        <div>Относительно окна (page): <span id="page">—</span></div>-->
+<!--        <div style="margin-top:8px; color:#555; font-size:13px;">Наведите курсор или коснитесь в области блока.</div>-->
+<!--    </div>-->
+<!--</div>-->
+
+<main class="wrap">
+    <div>
+        <label for="colorInput">Введите название цвета или значение</label>
+        <input id="colorInput" type="text" placeholder="Например: blue или #3498db" autocomplete="off" />
+    </div>
+
+    <div class="status" aria-live="polite">
+        <div class="swatch" id="swatch" aria-hidden="true"></div>
+        <div>
+            <div id="msg">Фон белый (введите корректный цвет)</div>
+    </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
